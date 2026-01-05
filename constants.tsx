@@ -32,7 +32,7 @@ export const PERSONAL_INFO = {
   name: "Kwesi",
   tagline: "Engineering premium digital solutions from the heart of Accra.",
   bio: "I'm a Senior Software Engineer & UI Architect based in Accra, Ghana. I specialize in building robust, scalable systems that solve real-world problems—from multi-tenant restaurant platforms to secure financial management systems. My mission is to elevate the Ghanaian tech ecosystem with world-class code and human-centered design.",
-  email: "hello@kwesi.dev",
+  email: "eofoe02@gmail.com",
   whatsapp: "233530153065"
 };
 
